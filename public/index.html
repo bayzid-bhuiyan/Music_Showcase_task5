@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Showcase</title>
+    <link href="https://fonts.googleapis.com/css?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="toolbar">
+        <div class="logo-area">
+            <i class="fas fa-music" style="color: var(--primary);"></i> Music<span style="color: var(--primary);">Showcase</span>
+        </div>
+
+        <div class="controls-wrapper">
+            <div class="control-group">
+                <label>Region</label>
+                <div class="select-wrapper">
+                    <select id="region-select">
+                        <option value="en_US">USA</option>
+                        <option value="de_DE">Germany</option>
+                        <option value="ua_UA">Ukraine</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <label>Seed</label>
+                <div class="input-with-icon">
+                    <input type="text" id="seed-input" value="12345">
+                    <button id="random-seed-btn" title="Randomize"><i class="fas fa-random"></i></button>
+                </div>
+            </div>
+
+            <div class="control-group slider-group">
+                <label>Likes: <span id="likes-display" class="badge">0</span></label>
+                <input type="range" id="likes-range" min="0" max="10" step="0.1" value="0">
+            </div>
+        </div>
+
+        <div class="view-toggles">
+            <button id="view-table" class="view-btn active" title="List View"><i class="fas fa-list"></i></button>
+            <button id="view-gallery" class="view-btn" title="Grid View"><i class="fas fa-th-large"></i></button>
+        </div>
+    </header>
+
+    <main id="app-container">
+        <div id="table-view" class="view-mode active-mode">
+            <div class="table-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="w-small">#</th>
+                            <th>Title</th>
+                            <th>Artist</th>
+                            <th>Album</th>
+                            <th>Genre</th>
+                            <th class="w-medium">Likes</th>
+                            <th class="w-icon"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        </tbody>
+                </table>
+            </div>
+            
+            <div class="pagination">
+                <button id="prev-page" class="btn-secondary"><i class="fas fa-arrow-left"></i> Prev</button>
+                <span id="page-indicator">Page 1</span>
+                <button id="next-page" class="btn-primary">Next <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <div id="gallery-view" class="view-mode">
+            <div id="gallery-grid" class="gallery-grid">
+                </div>
+            <div id="loading-indicator">
+                <div class="spinner"></div> Loading more...
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

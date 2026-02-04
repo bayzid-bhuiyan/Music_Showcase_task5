@@ -1,0 +1,13 @@
+{
+  "region_name": "Ukrainian (Ukraine)",
+  "locale_code": "uk",
+  "genres": [
+    "Pop", "Rock", "Folk", "Hip Hop", "Electro-Folk", "Estrada", "Indie", "Jazz", "Metal", "Classical", "Bard", "Chanson"
+  ],
+  "album_types": [
+    "Альбом", "Сингл", "EP", "Збірка", "Наживо", "Ремікс", "Демо", "Антологія"
+  ],
+  "cover_themes": [
+    "embroidery", "fields", "kyiv", "mountains", "modern", "abstract", "blue-yellow", "art"
+  ]
+}

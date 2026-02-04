@@ -1,0 +1,13 @@
+{
+  "region_name": "German (Germany)",
+  "locale_code": "de",
+  "genres": [
+    "Schlager", "Deutschrock", "Techno", "Krautrock", "Neue Deutsche Welle", "Pop", "Volksmusik", "Hip Hop", "Electro", "Metal", "Klassik", "Liedermacher"
+  ],
+  "album_types": [
+    "Album", "Single", "EP", "Sammelalbum", "Live-Aufnahme", "Remix", "Demo", "Best Of"
+  ],
+  "cover_themes": [
+    "industrial", "forest", "clean", "bauhaus", "techno", "retro", "berlin", "dark"
+  ]
+}
